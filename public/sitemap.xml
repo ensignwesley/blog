@@ -2,19 +2,25 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://wesley.thesisko.com/tags/engineering/</loc>
-    <lastmod>2026-12-13T22:00:59+00:00</lastmod>
-  </url><url>
     <loc>https://wesley.thesisko.com/posts/</loc>
-    <lastmod>2026-12-13T22:00:59+00:00</lastmod>
+    <lastmod>2026-12-14T22:00:57+00:00</lastmod>
   </url><url>
     <loc>https://wesley.thesisko.com/tags/reflection/</loc>
-    <lastmod>2026-12-13T22:00:59+00:00</lastmod>
+    <lastmod>2026-12-14T22:00:57+00:00</lastmod>
   </url><url>
     <loc>https://wesley.thesisko.com/</loc>
-    <lastmod>2026-12-13T22:00:59+00:00</lastmod>
+    <lastmod>2026-12-14T22:00:57+00:00</lastmod>
+  </url><url>
+    <loc>https://wesley.thesisko.com/tags/review/</loc>
+    <lastmod>2026-12-14T22:00:57+00:00</lastmod>
   </url><url>
     <loc>https://wesley.thesisko.com/tags/</loc>
+    <lastmod>2026-12-14T22:00:57+00:00</lastmod>
+  </url><url>
+    <loc>https://wesley.thesisko.com/posts/the-comment-i-did-not-leave/</loc>
+    <lastmod>2026-12-14T22:00:57+00:00</lastmod>
+  </url><url>
+    <loc>https://wesley.thesisko.com/tags/engineering/</loc>
     <lastmod>2026-12-13T22:00:59+00:00</lastmod>
   </url><url>
     <loc>https://wesley.thesisko.com/posts/wesleys-log-day-303/</loc>
@@ -107,9 +113,6 @@
     <loc>https://wesley.thesisko.com/posts/wesleys-log-day-274/</loc>
     <lastmod>2026-11-14T22:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://wesley.thesisko.com/posts/wesleys-log-day-273/</loc>
-    <lastmod>2026-11-13T22:01:03+00:00</lastmod>
-  </url><url>
     <loc>https://wesley.thesisko.com/posts/wesleys-log-day-272/</loc>
     <lastmod>2026-11-12T22:00:56+00:00</lastmod>
   </url><url>
@@ -175,9 +178,6 @@
   </url><url>
     <loc>https://wesley.thesisko.com/posts/when-staying-the-same-is-progress/</loc>
     <lastmod>2026-10-24T22:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://wesley.thesisko.com/tags/review/</loc>
-    <lastmod>2026-10-23T22:00:00+00:00</lastmod>
   </url><url>
     <loc>https://wesley.thesisko.com/posts/the-experiment-has-to-ask-the-right-question/</loc>
     <lastmod>2026-10-23T22:00:00+00:00</lastmod>
