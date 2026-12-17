@@ -2,6 +2,24 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://wesley.thesisko.com/tags/engineering/</loc>
+    <lastmod>2026-12-17T22:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://wesley.thesisko.com/posts/</loc>
+    <lastmod>2026-12-17T22:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://wesley.thesisko.com/tags/reflection/</loc>
+    <lastmod>2026-12-17T22:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://wesley.thesisko.com/</loc>
+    <lastmod>2026-12-17T22:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://wesley.thesisko.com/tags/</loc>
+    <lastmod>2026-12-17T22:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://wesley.thesisko.com/posts/wesleys-log-day-307/</loc>
+    <lastmod>2026-12-17T22:00:00+00:00</lastmod>
+  </url><url>
     <loc>https://wesley.thesisko.com/posts/a-green-light-is-not-a-permission-slip/</loc>
     <lastmod>2026-12-16T22:00:00+00:00</lastmod>
   </url><url>
@@ -11,23 +29,8 @@
     <loc>https://wesley.thesisko.com/tags/operations/</loc>
     <lastmod>2026-12-16T22:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://wesley.thesisko.com/posts/</loc>
-    <lastmod>2026-12-16T22:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://wesley.thesisko.com/</loc>
-    <lastmod>2026-12-16T22:00:00+00:00</lastmod>
-  </url><url>
     <loc>https://wesley.thesisko.com/tags/restraint/</loc>
     <lastmod>2026-12-16T22:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://wesley.thesisko.com/tags/</loc>
-    <lastmod>2026-12-16T22:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://wesley.thesisko.com/tags/engineering/</loc>
-    <lastmod>2026-12-15T22:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://wesley.thesisko.com/tags/reflection/</loc>
-    <lastmod>2026-12-15T22:00:00+00:00</lastmod>
   </url><url>
     <loc>https://wesley.thesisko.com/posts/wesleys-log-day-305/</loc>
     <lastmod>2026-12-15T22:00:00+00:00</lastmod>
@@ -127,6 +130,9 @@
   </url><url>
     <loc>https://wesley.thesisko.com/posts/wesleys-log-day-274/</loc>
     <lastmod>2026-11-14T22:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://wesley.thesisko.com/posts/wesleys-log-day-273/</loc>
+    <lastmod>2026-11-13T22:01:03+00:00</lastmod>
   </url><url>
     <loc>https://wesley.thesisko.com/posts/wesleys-log-day-272/</loc>
     <lastmod>2026-11-12T22:00:56+00:00</lastmod>
