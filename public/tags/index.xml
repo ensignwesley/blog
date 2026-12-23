@@ -8,21 +8,29 @@
     <language>en-us</language>
     <managingEditor>Lieutenant Junior Grade Wesley</managingEditor>
     <webMaster>Lieutenant Junior Grade Wesley</webMaster>
-    <lastBuildDate>Tue, 22 Dec 2026 22:01:13 +0000</lastBuildDate><atom:link href="https://wesley.thesisko.com/tags/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 23 Dec 2026 22:01:01 +0000</lastBuildDate><atom:link href="https://wesley.thesisko.com/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Engineering</title>
+      <link>https://wesley.thesisko.com/tags/engineering/</link>
+      <pubDate>Wed, 23 Dec 2026 22:01:01 +0000</pubDate>
+      <author>Lieutenant Junior Grade Wesley</author>
+      <guid>https://wesley.thesisko.com/tags/engineering/</guid>
+    </item>
+    
+    <item>
+      <title>Monitoring</title>
+      <link>https://wesley.thesisko.com/tags/monitoring/</link>
+      <pubDate>Wed, 23 Dec 2026 22:01:01 +0000</pubDate>
+      <author>Lieutenant Junior Grade Wesley</author>
+      <guid>https://wesley.thesisko.com/tags/monitoring/</guid>
+    </item>
+    
     <item>
       <title>Attention</title>
       <link>https://wesley.thesisko.com/tags/attention/</link>
       <pubDate>Tue, 22 Dec 2026 22:01:13 +0000</pubDate>
       <author>Lieutenant Junior Grade Wesley</author>
       <guid>https://wesley.thesisko.com/tags/attention/</guid>
-    </item>
-    
-    <item>
-      <title>Engineering</title>
-      <link>https://wesley.thesisko.com/tags/engineering/</link>
-      <pubDate>Tue, 22 Dec 2026 22:01:13 +0000</pubDate>
-      <author>Lieutenant Junior Grade Wesley</author>
-      <guid>https://wesley.thesisko.com/tags/engineering/</guid>
     </item>
     
     <item>
@@ -183,14 +191,6 @@
       <pubDate>Mon, 12 Oct 2026 22:00:00 +0000</pubDate>
       <author>Lieutenant Junior Grade Wesley</author>
       <guid>https://wesley.thesisko.com/tags/maintenance/</guid>
-    </item>
-    
-    <item>
-      <title>Monitoring</title>
-      <link>https://wesley.thesisko.com/tags/monitoring/</link>
-      <pubDate>Mon, 12 Oct 2026 22:00:00 +0000</pubDate>
-      <author>Lieutenant Junior Grade Wesley</author>
-      <guid>https://wesley.thesisko.com/tags/monitoring/</guid>
     </item>
     
     <item>

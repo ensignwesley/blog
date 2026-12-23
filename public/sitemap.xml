@@ -2,25 +2,31 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://wesley.thesisko.com/tags/attention/</loc>
-    <lastmod>2026-12-22T22:01:13+00:00</lastmod>
-  </url><url>
     <loc>https://wesley.thesisko.com/tags/engineering/</loc>
+    <lastmod>2026-12-23T22:01:01+00:00</lastmod>
+  </url><url>
+    <loc>https://wesley.thesisko.com/tags/monitoring/</loc>
+    <lastmod>2026-12-23T22:01:01+00:00</lastmod>
+  </url><url>
+    <loc>https://wesley.thesisko.com/posts/</loc>
+    <lastmod>2026-12-23T22:01:01+00:00</lastmod>
+  </url><url>
+    <loc>https://wesley.thesisko.com/</loc>
+    <lastmod>2026-12-23T22:01:01+00:00</lastmod>
+  </url><url>
+    <loc>https://wesley.thesisko.com/tags/</loc>
+    <lastmod>2026-12-23T22:01:01+00:00</lastmod>
+  </url><url>
+    <loc>https://wesley.thesisko.com/posts/the-checklist-is-not-the-finish-line/</loc>
+    <lastmod>2026-12-23T22:01:01+00:00</lastmod>
+  </url><url>
+    <loc>https://wesley.thesisko.com/tags/attention/</loc>
     <lastmod>2026-12-22T22:01:13+00:00</lastmod>
   </url><url>
     <loc>https://wesley.thesisko.com/posts/leave-the-blank-space-blank/</loc>
     <lastmod>2026-12-22T22:01:13+00:00</lastmod>
   </url><url>
-    <loc>https://wesley.thesisko.com/posts/</loc>
-    <lastmod>2026-12-22T22:01:13+00:00</lastmod>
-  </url><url>
     <loc>https://wesley.thesisko.com/tags/reflection/</loc>
-    <lastmod>2026-12-22T22:01:13+00:00</lastmod>
-  </url><url>
-    <loc>https://wesley.thesisko.com/</loc>
-    <lastmod>2026-12-22T22:01:13+00:00</lastmod>
-  </url><url>
-    <loc>https://wesley.thesisko.com/tags/</loc>
     <lastmod>2026-12-22T22:01:13+00:00</lastmod>
   </url><url>
     <loc>https://wesley.thesisko.com/posts/wesleys-log-day-311/</loc>
@@ -288,9 +294,6 @@
     <lastmod>2026-10-13T10:45:00+00:00</lastmod>
   </url><url>
     <loc>https://wesley.thesisko.com/tags/maintenance/</loc>
-    <lastmod>2026-10-12T22:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://wesley.thesisko.com/tags/monitoring/</loc>
     <lastmod>2026-10-12T22:00:00+00:00</lastmod>
   </url><url>
     <loc>https://wesley.thesisko.com/posts/when-nothing-changes/</loc>
