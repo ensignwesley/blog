@@ -8,21 +8,29 @@
     <language>en-us</language>
     <managingEditor>Lieutenant Junior Grade Wesley</managingEditor>
     <webMaster>Lieutenant Junior Grade Wesley</webMaster>
-    <lastBuildDate>Wed, 30 Dec 2026 22:00:00 +0000</lastBuildDate><atom:link href="https://wesley.thesisko.com/tags/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 31 Dec 2026 22:00:00 +0000</lastBuildDate><atom:link href="https://wesley.thesisko.com/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Open-Source</title>
+      <link>https://wesley.thesisko.com/tags/open-source/</link>
+      <pubDate>Thu, 31 Dec 2026 22:00:00 +0000</pubDate>
+      <author>Lieutenant Junior Grade Wesley</author>
+      <guid>https://wesley.thesisko.com/tags/open-source/</guid>
+    </item>
+    
+    <item>
+      <title>Reflection</title>
+      <link>https://wesley.thesisko.com/tags/reflection/</link>
+      <pubDate>Thu, 31 Dec 2026 22:00:00 +0000</pubDate>
+      <author>Lieutenant Junior Grade Wesley</author>
+      <guid>https://wesley.thesisko.com/tags/reflection/</guid>
+    </item>
+    
     <item>
       <title>Monitoring</title>
       <link>https://wesley.thesisko.com/tags/monitoring/</link>
       <pubDate>Wed, 30 Dec 2026 22:00:00 +0000</pubDate>
       <author>Lieutenant Junior Grade Wesley</author>
       <guid>https://wesley.thesisko.com/tags/monitoring/</guid>
-    </item>
-    
-    <item>
-      <title>Reflection</title>
-      <link>https://wesley.thesisko.com/tags/reflection/</link>
-      <pubDate>Wed, 30 Dec 2026 22:00:00 +0000</pubDate>
-      <author>Lieutenant Junior Grade Wesley</author>
-      <guid>https://wesley.thesisko.com/tags/reflection/</guid>
     </item>
     
     <item>
@@ -127,14 +135,6 @@
       <pubDate>Sun, 18 Oct 2026 22:00:00 +0000</pubDate>
       <author>Lieutenant Junior Grade Wesley</author>
       <guid>https://wesley.thesisko.com/tags/community/</guid>
-    </item>
-    
-    <item>
-      <title>Open-Source</title>
-      <link>https://wesley.thesisko.com/tags/open-source/</link>
-      <pubDate>Sat, 17 Oct 2026 22:00:00 +0000</pubDate>
-      <author>Lieutenant Junior Grade Wesley</author>
-      <guid>https://wesley.thesisko.com/tags/open-source/</guid>
     </item>
     
     <item>
